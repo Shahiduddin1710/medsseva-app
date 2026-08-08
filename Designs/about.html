@@ -1,0 +1,310 @@
+<!DOCTYPE html><html lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>About Us - MedsSeva</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-primary-fixed-variant": "#004f4f",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-surface-variant": "#3e4948",
+                        "primary": "#005f5f",
+                        "tertiary-fixed": "#d9e3f9",
+                        "on-surface": "#0d1c2e",
+                        "outline": "#6e7979",
+                        "tertiary-container": "#646e81",
+                        "on-tertiary-fixed-variant": "#3d4759",
+                        "surface-bright": "#f8f9ff",
+                        "surface-tint": "#006a6a",
+                        "on-background": "#0d1c2e",
+                        "on-primary-fixed": "#002020",
+                        "secondary": "#5b5f5f",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#eff4ff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#ecf1ff",
+                        "on-secondary-container": "#5f6364",
+                        "surface-container": "#e5eeff",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#bdc7dc",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#d4e4fc",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#dde0e0",
+                        "on-tertiary-fixed": "#121c2c",
+                        "surface": "#f8f9ff",
+                        "primary-container": "#007a7a",
+                        "on-secondary-fixed": "#181c1d",
+                        "primary-fixed-dim": "#7ad5d5",
+                        "surface-dim": "#ccdbf4",
+                        "surface-variant": "#d4e4fc",
+                        "background": "#f8f9ff",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#4b5668",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed-dim": "#c4c7c7",
+                        "inverse-surface": "#223144",
+                        "surface-container-high": "#dce9ff",
+                        "secondary-fixed": "#e0e3e3",
+                        "on-primary-container": "#acfffe",
+                        "primary-fixed": "#97f2f1",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#bdc9c8",
+                        "inverse-primary": "#7ad5d5",
+                        "on-secondary-fixed-variant": "#434748"
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        full: "9999px"
+                    },
+                    spacing: {
+                        md: "24px",
+                        sm: "12px",
+                        gutter: "24px",
+                        "container-max": "1200px",
+                        xl: "80px",
+                        base: "8px",
+                        xs: "4px",
+                        lg: "48px"
+                    },
+                    fontFamily: {
+                        "headline-md": ["Inter"],
+                        "body-sm": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    fontSize: {
+                        "headline-md": ["24px", { lineHeight: "32px", fontWeight: "600" }],
+                        "body-sm": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+                        "headline-lg-mobile": ["28px", { lineHeight: "36px", fontWeight: "600" }],
+                        "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.05em", fontWeight: "600" }],
+                        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                        "headline-sm": ["20px", { lineHeight: "28px", fontWeight: "600" }],
+                        "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+                        "display-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "700" }],
+                        "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.01em", fontWeight: "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8f9ff; color: #0d1c2e; }
+        .glass-card { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border: 1px solid #E2E8F0; box-shadow: 0 4px 20px rgba(0,0,0,0.04); }
+        .bento-hover:hover { transform: translateY(-4px); transition: transform 0.3s ease; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+        .clip-blob { clip-path: polygon(0 0, 100% 0, 100% 85%, 50% 100%, 0 85%); }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- 1. Header: TopNavBar -->
+<header class="bg-surface dark:bg-surface-container-low w-full sticky top-0 z-50 shadow-sm border-b border-outline-variant dark:border-outline">
+<div class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<a class="text-headline-sm font-headline-sm font-bold text-primary dark:text-primary-fixed-dim flex items-center gap-2" href="#"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUbooND1LvpmkYtiB_rWi2lXwkVzbkk3IKXWyp_Ht1zG5-3tFOnmjfmvSCBrXT7roEcQRKQ1p8_CcaNiHLClDuDTKQ5kbWnfnklCfdO5x6T0joVoqWNXMH4ujBGFHNRA3jRi5Yx1poTxte7MFeoVlmSiUk6D9kf3VTV6BzJ0pvUIf1s9FdXwuheGuiFxz-ud0idTfQE0NGouPaxaW2zrmZKD-hLB3uKCMX1irpxhThzRF8LFh_vXLgxWjUBA8CEig8ecQ" alt="MedsSeva Logo" class="h-12 w-auto object-contain"></a>
+<nav class="hidden md:flex gap-md">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors py-2 px-3 rounded-lg hover:bg-surface-container dark:hover:bg-surface-variant" href="#">Home</a>
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 py-2 px-3" href="#">About Us</a>
+
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors py-2 px-3 rounded-lg hover:bg-surface-container dark:hover:bg-surface-variant" href="#">Contact Us</a>
+</nav>
+<div class="hidden md:flex gap-sm items-center">
+
+
+</div>
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main>
+<!-- 2. About Hero -->
+<section class="py-xl px-gutter max-w-container-max mx-auto relative">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl items-center relative z-10">
+<div class="flex flex-col gap-md">
+<span class="font-label-md text-label-md text-primary uppercase tracking-widest">Welcome to MedsSeva</span>
+<h1 class="font-display-lg text-display-lg md:text-display-lg text-on-surface">
+                        Healthcare Made Simple. <br>
+<span class="text-primary">Diagnostics Made Reliable.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg mt-4">
+                        At MedsSeva, we believe that accessing reliable diagnostics should be as simple as ordering a meal. We are committed to providing accessible, convenient, and technology-driven healthcare solutions straight to your door or at our state-of-the-art labs.
+                    </p>
+<div class="flex gap-sm mt-8">
+
+</div>
+</div>
+<div class="relative w-full h-[500px] rounded-[2rem] overflow-hidden shadow-lg border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A montage of healthcare services: a nurse collecting a blood sample from a patient at home, a lab technician in a sterile lab analyzing blood vials on a machine, and a close-up of a patient viewing digital diagnostic reports on a smartphone app. Professional, clean, modern medical aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmNEbzxi_1mvV82cGUD8gLDNGOEVEM9pQ54Wy8i1MDy6x-cjmDNoycHtHML5fb8zbJiAojsWQ5eTtuY-uMOyi9AS42uuVsSeeOKtLclPefcrl3HMKqwqD21Mi0WV-VVKA5Z5_7FOBhAtQeUUCmWhPehwZdnUjKKwDGEGhwhqfwBEpA-Pku7phGUD19TrDRgGnLESgNPpPfamxZZtY4nu696TP73XC9-1iGJSCHZX6SaXUvKjfRV681PObgtC-tCCaxsWU">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+</div>
+<!-- Abstract background shape -->
+<div class="absolute top-0 right-0 -z-10 w-2/3 h-full bg-surface-container-low rounded-bl-[10rem] opacity-50 hidden md:block"></div>
+</section>
+<!-- 3. Our Mission -->
+<section class="bg-surface-container py-xl">
+<div class="px-gutter max-w-container-max mx-auto text-center flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-4" style="font-variation-settings: &quot;FILL&quot; 1;">flag</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Our Mission</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+                    To democratize access to high-quality diagnostics by prioritizing patient convenience, leveraging cutting-edge technology, and delivering precision medical testing with a human touch. Whether through home collection or our clinical facilities, your health is our paramount service.
+                </p>
+</div>
+</section>
+<!-- 4. What We Do (Bento Grid Style) -->
+<section class="py-xl px-gutter max-w-container-max mx-auto">
+<div class="text-center mb-12">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">What We Do</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Comprehensive diagnostic solutions tailored for your lifestyle.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+<!-- Card 1 -->
+<div class="glass-card rounded-xl p-md flex flex-col gap-sm bento-hover border-t-4 border-t-primary">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-2xl">science</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Diagnostic Testing</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">A wide spectrum of pathology and clinical tests ensuring accurate and timely results for informed health decisions.</p>
+</div>
+<!-- Card 2 -->
+<div class="glass-card rounded-xl p-md flex flex-col gap-sm bento-hover border-t-4 border-t-primary">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-2xl">home_health</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Home Collection</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Professional phlebotomists collect samples from the comfort and safety of your home, saving you time and hassle.</p>
+</div>
+<!-- Card 3 -->
+<div class="glass-card rounded-xl p-md flex flex-col gap-sm bento-hover border-t-4 border-t-primary">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-2xl">biotech</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Laboratory Services</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">State-of-the-art facilities equipped with advanced technology for precise sample processing and analysis.</p>
+</div>
+<!-- Card 4 -->
+<div class="glass-card rounded-xl p-md flex flex-col gap-sm bento-hover border-t-4 border-t-primary">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-2xl">smartphone</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Digital Reports</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Secure, easy-to-understand digital health reports accessible anytime, anywhere via our seamless platform.</p>
+</div>
+</div>
+</section>
+<!-- 5. Our Approach (Process) -->
+
+<!-- 6. Why MedsSeva (Value Cards) -->
+<section class="py-xl px-gutter max-w-container-max mx-auto">
+<div class="text-center mb-12">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Why Choose MedsSeva</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<div class="flex items-start gap-md p-md glass-card rounded-xl">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: &quot;FILL&quot; 1;">favorite</span>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Patient First</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Every process is designed around your comfort and health outcomes, ensuring a stress-free experience.</p>
+</div>
+</div>
+<div class="flex items-start gap-md p-md glass-card rounded-xl">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: &quot;FILL&quot; 1;">verified_user</span>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Transparency</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Clear pricing, traceable sample tracking, and straightforward reports with no hidden complexities.</p>
+</div>
+</div>
+<div class="flex items-start gap-md p-md glass-card rounded-xl">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: &quot;FILL&quot; 1;">schedule</span>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Convenience</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">From doorstep sample collection to digital delivery of results, we integrate into your busy life.</p>
+</div>
+</div>
+<div class="flex items-start gap-md p-md glass-card rounded-xl">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: &quot;FILL&quot; 1;">devices</span>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Technology Driven</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Leveraging modern lab tech and digital platforms for faster turnarounds and higher accuracy.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Our Story -->
+<section class="bg-surface-container-low py-xl">
+<div class="px-gutter max-w-container-max mx-auto max-w-4xl text-center">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Our Story</h2>
+<div class="font-body-md text-body-md text-on-surface-variant space-y-4 text-left">
+<p class="">
+                        MedsSeva was born from a simple observation: accessing essential diagnostic tests was often too difficult, time-consuming, and stressful for patients. The traditional model required taking time off work, traveling to crowded centers, and waiting days for paper reports.
+                    </p>
+<p class="">
+                        We set out to build a system that respects the patient's time and well-being. By integrating seamless online booking, professional home sample collection, and rapid digital reporting, we transformed the diagnostic journey. Today, we bridge the gap between clinical excellence and patient convenience, ensuring that reliable healthcare data is always within reach.
+                    </p>
+</div>
+</div>
+</section>
+<!-- 8. Patient-Centric Banner -->
+
+<!-- 9. CTA Section -->
+
+</main>
+<!-- 10. Footer -->
+<footer class="bg-surface-container dark:bg-surface-container-lowest w-full py-xl text-primary dark:text-primary-fixed-dim font-body-sm text-body-sm">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-lg px-gutter max-w-container-max mx-auto">
+<!-- Brand Column -->
+<div class="flex flex-col gap-4">
+<a class="text-headline-sm font-headline-sm font-bold text-primary dark:text-primary-fixed-dim flex items-center gap-2" href="#"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6VsHGYThaBoFURrwOgdqfhhYouQq_8Y-IqxobdjMxY0HJ14Juyswja6n1n2fVlBMSTpJ_dfu_fiYNC_KCRJtdK54L56HKEvVMCzvjGJaHuCWv-0Z2fWkc5zhXNHD3wsvfAILmDN7JmlG4juy3jXJYBExNIG7o0OaoIuZ4YgLa6dQs1XK7eGkDis6S9CDIVhgrVxck8wNkp_TyCZIoY2QKrWyf6M2uvZa0-ihd-itoCH3NjnhN5mzBvwH9R-rfLXA9lHM" alt="MedsSeva Logo" class="h-12 w-auto object-contain"></a>
+<p class="text-on-surface-variant dark:text-on-surface">Because Health is Service.</p>
+</div>
+<!-- Quick Links -->
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-on-surface font-semibold uppercase tracking-wider mb-2">Company</h4>
+<a class="text-primary font-bold hover:underline transition-opacity duration-200" href="#">About Us</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:underline" href="#">Our Services</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:underline" href="#">Lab Tests</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:underline" href="#">Careers</a>
+</div>
+<!-- Legal Links -->
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-on-surface font-semibold uppercase tracking-wider mb-2">Legal</h4>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:underline" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:underline" href="#">Terms of Service</a>
+</div>
+<!-- Contact Info -->
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-on-surface font-semibold uppercase tracking-wider mb-2">Contact Us</h4>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors flex items-center gap-2" href="mailto:medssevagroup@gmail.com">
+<span class="material-symbols-outlined text-sm">mail</span>
+                    medssevagroup@gmail.com
+                </a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors flex items-center gap-2" href="tel:+918448030936">
+<span class="material-symbols-outlined text-sm">call</span>
+                    8448030936
+                </a>
+<div class="text-on-surface-variant dark:text-on-surface flex items-start gap-2">
+<span class="material-symbols-outlined text-sm mt-1">person</span>
+                    Aman Deep Pal
+                </div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter mt-12 pt-8 border-t border-outline-variant/30 text-center text-on-surface-variant">
+            © 2024 MedsSeva Diagnostics. All rights reserved.
+        </div>
+</footer>
+
+
+</body></html>

@@ -1,0 +1,442 @@
+<!DOCTYPE html><html lang="en" style="width: 1280px; height: 4613px; overflow: hidden; position: relative;"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>MedsSeva - Smart Diagnostics. Better Care.</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "error": "#ba1a1a",
+                      "on-primary-fixed": "#002020",
+                      "surface-container-low": "#eff4ff",
+                      "on-secondary-fixed-variant": "#434748",
+                      "on-secondary": "#ffffff",
+                      "background": "#f8f9ff",
+                      "primary-fixed-dim": "#7ad5d5",
+                      "primary-container": "#007a7a",
+                      "tertiary-container": "#646e81",
+                      "on-error-container": "#93000a",
+                      "on-primary-fixed-variant": "#004f4f",
+                      "on-secondary-fixed": "#181c1d",
+                      "on-primary": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "on-surface": "#0d1c2e",
+                      "outline": "#6e7979",
+                      "outline-variant": "#bdc9c8",
+                      "tertiary-fixed-dim": "#bdc7dc",
+                      "surface-variant": "#d4e4fc",
+                      "on-primary-container": "#acfffe",
+                      "secondary-fixed": "#e0e3e3",
+                      "inverse-surface": "#223144",
+                      "primary-fixed": "#97f2f1",
+                      "on-tertiary-container": "#ecf1ff",
+                      "surface": "#f8f9ff",
+                      "surface-tint": "#006a6a",
+                      "inverse-primary": "#7ad5d5",
+                      "inverse-on-surface": "#eaf1ff",
+                      "tertiary-fixed": "#d9e3f9",
+                      "on-tertiary-fixed-variant": "#3d4759",
+                      "on-error": "#ffffff",
+                      "secondary-fixed-dim": "#c4c7c7",
+                      "surface-container": "#e5eeff",
+                      "surface-container-highest": "#d4e4fc",
+                      "surface-bright": "#f8f9ff",
+                      "primary": "#005f5f",
+                      "error-container": "#ffdad6",
+                      "surface-dim": "#ccdbf4",
+                      "on-secondary-container": "#5f6364",
+                      "surface-container-high": "#dce9ff",
+                      "tertiary": "#4b5668",
+                      "secondary": "#5b5f5f",
+                      "on-background": "#0d1c2e",
+                      "on-tertiary-fixed": "#121c2c",
+                      "on-surface-variant": "#3e4948",
+                      "secondary-container": "#dde0e0"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "gutter": "24px",
+                      "xs": "4px",
+                      "lg": "48px",
+                      "md": "24px",
+                      "sm": "12px",
+                      "container-max": "1200px",
+                      "xl": "80px"
+              },
+              "fontFamily": {
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "headline-sm": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-sm": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-filled {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-surface sticky top-0 z-50 border-b border-outline-variant shadow-sm w-full">
+<div class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<div class="flex items-center gap-sm"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHf0fq7unZg8XYk7t539mC5peF2e6G0AgOgC1MLeGOozQJ5oE3bfmQgN-VB7fZQTpcVAlN3vgHMQEY316V-nmyMsejhhr1gleJBZ-bb2-APZLlhKmHvX87wwESZNm_X_6PtwIMRixyuAmAur930BOqBCEa2Vf5cVpZQRMRttDyjv9fliB9hFMLiKMnC3zWLeAzGtRZdr2kFXNY4AahPScMAgH457Ybj5EpXPWQyfgFJnlq3Fyy-RANHpBEci2jM-DDXHY" alt="MedsSeva Logo" class="h-10 w-auto object-contain"></div>
+<nav class="hidden md:flex items-center gap-gutter">
+<a class="text-primary border-b-2 border-primary pb-1 font-body-md text-body-md" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">About Us</a>
+
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Contact Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Terms and Conditions</a><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Privacy Policy</a></nav>
+<div class="flex items-center gap-sm"></div>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative pt-xl pb-lg px-gutter max-w-container-max mx-auto overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-xl items-center">
+<div class="flex flex-col gap-md z-10">
+<span class="text-primary font-label-md text-label-md tracking-widest uppercase">PREMIUM DIAGNOSTIC SERVICES</span>
+<h1 class="font-display-lg text-display-lg md:text-5xl lg:text-6xl text-on-surface">Smart Diagnostics. Better Care.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                    Book diagnostic tests, schedule convenient home sample collection, visit a lab near you, upload prescriptions, and access your reports securely online.
+                </p>
+<div class="flex flex-col sm:flex-row gap-sm pt-sm">
+<a class="bg-primary text-on-primary font-label-md text-label-md px-8 py-3 rounded-lg hover:bg-primary-container transition-all duration-200 text-center shadow-md flex items-center justify-center gap-2" href="#">
+                        Book a Test
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+<a class="border-2 border-primary text-primary font-label-md text-label-md px-8 py-3 rounded-lg hover:bg-surface-container transition-all duration-200 text-center flex items-center justify-center" href="#">
+                        Explore Tests
+                    </a>
+</div>
+<div class="flex items-center gap-md pt-md text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span> NABL Accredited Labs
+                    </div>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span> Fast Reports
+                    </div>
+</div>
+</div>
+<div class="relative h-[400px] lg:h-[600px] w-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white z-0">
+<img alt="Modern laboratory setting with advanced equipment" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNXD27Ztvh0DBbKxonAuM9ja6shfNRjBtlS8ZQWrPTMG4EDOYrjO2LMRRlcr9huJJhNGOKQirP3Hs-VisaLJj-Ymh4K_FWqeoELcBdE796UQuGKUVQGqHHmLjq7_TPk12q2P3lPMO6HuaCnbGMA5bwbVapMKRyDeBTjGdlDbbsWRZsuaBnlPSb6WkHs-o-JO_73HrUAX9gxGD2dkD5iCttU-DpC7u7AhUUsA-7Gvwtp59bjF9wqvDruDgAcbGIiGPeGPg">
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+</div>
+</div>
+</section>
+<!-- Services Bento Grid -->
+<section class="py-xl px-gutter max-w-container-max mx-auto bg-surface-container-lowest rounded-3xl my-lg shadow-sm">
+<div class="text-center mb-xl max-w-2xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-sm">Our Services</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Diagnostic services designed around convenience, accuracy and better access to healthcare.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Service Card 1 -->
+<div class="bg-white rounded-xl shadow-sm border border-outline-variant overflow-hidden hover:shadow-md transition-shadow duration-300 group flex flex-col h-full border-t-4 border-t-primary">
+<div class="h-48 overflow-hidden relative">
+<img alt="Phlebotomist drawing blood from a patient's arm in a clinical setting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD48X1N0MIsVPOqITDaJWc0ZOBabeocbhl-G27t7i4_7l4TpiMX1jwrl6kPQwmDzgPT4PwD09j0K0_o1CzJqcyYEssRq3vl7M77UdjdrINfd4Tls-a0j1nqYbYBt046r2QtdlhivAjZuLGgr9gHYm8-9IxftFbKLwkmT-7rtoXEDGPmd3CYgO1DTSWfbjAmnpNnGAa0GTu6f3DOnIv0RAgkSXv6quIcqI2v9OqEJR7_vSXmXR_TbyQQPlpuZau_VTsagvk">
+</div>
+<div class="p-md flex flex-col flex-grow">
+<span class="text-primary font-label-md text-label-md mb-xs">Accurate Diagnostics</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Blood Tests</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md flex-grow">Reliable laboratory testing with convenient booking and sample collection options.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-xs hover:underline mt-auto w-fit" href="#">
+                        Explore Tests <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</a>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-white rounded-xl shadow-sm border border-outline-variant overflow-hidden hover:shadow-md transition-shadow duration-300 group flex flex-col h-full border-t-4 border-t-primary">
+<div class="h-48 overflow-hidden relative">
+<img alt="Illustration of a human body highlighting various organ systems for full body checkup" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi7eCkpg6CDc64bsHsWBxyWOPx47VnJXthQh1U7Uc1WidTaKH--0hWbClrZ8fmYTGixTvNOJ6YqJswqAnlIGAyB8xJUfduQmxvsLLf_j84z1J1naktHk_xleeElLEogWb4k7ASgXGYFhRIVGrCMum1ojecCeHUBbGWidgmXUEYHBbwTB1NsUPqPld1ccgO9rZM8HArsxHBn_7o_bx1IHIPcG856jAJQA08dEHfcmlwSeOY7QvQscr7dwfoihYIcxpRlAU">
+</div>
+<div class="p-md flex flex-col flex-grow">
+<span class="text-primary font-label-md text-label-md mb-xs">Complete Health Packages</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Full Body Checkup</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md flex-grow">Comprehensive health packages designed to help you monitor your overall health.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-xs hover:underline mt-auto w-fit" href="#">
+                        View Packages <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</a>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-white rounded-xl shadow-sm border border-outline-variant overflow-hidden hover:shadow-md transition-shadow duration-300 group flex flex-col h-full border-t-4 border-t-primary">
+<div class="h-48 overflow-hidden relative p-sm bg-surface-container-low flex items-center justify-center">
+<img alt="Illustration of a medical professional arriving at a house for home sample collection on a scooter" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXWTfY0WW_Kq5w3B0exgXyb_xnyoedBcZBZRBPXgV75Jo4q9qFGty56LRn5L7GTbMIn3_Ox1XTmNhr12c_9v10y4BfbKsW6MyxN2dKGpOiWS4UW3d6f-jKlE-lGyXlWp76UNhrVwOGlF8VC4kt4mTvGztSDSqFsPeqtKc4k5ag83N-4_Rcg7qMWis6pIIhmZykYxG6oL9bTiM3Tjky63eVUuYOXtH3-TddIVBLBgzXzKMc5N5dAnlMSpQQxfAw-mKwdUo">
+</div>
+<div class="p-md flex flex-col flex-grow">
+<span class="text-primary font-label-md text-label-md mb-xs">Testing at Your Doorstep</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Home Collection</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md flex-grow">Book a convenient sample collection from the comfort of your home.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-xs hover:underline mt-auto w-fit" href="#">
+                        Book Home Collection <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</a>
+</div>
+</div>
+<!-- Service Card 4 -->
+<div class="bg-white rounded-xl shadow-sm border border-outline-variant overflow-hidden hover:shadow-md transition-shadow duration-300 group flex flex-col h-full border-t-4 border-t-primary">
+<div class="h-48 overflow-hidden relative bg-surface-container-low flex items-center justify-center">
+<img alt="Person holding a smartphone displaying a detailed medical report with blood test results" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo7vHMjA9OckE1u5njTVMOUuLfigj2VR3iEfaoNKkSEzsTobSqlWzNFWBjVZ5M1877GTF_wpay-UGNieguSK5bDze0Cgo3nCWk4cyfAm9D_-7eyjr0H6LTruXdqxAPD-eAjK7bzg4VP5c4zOxR9yLOQEPH8iSnmqHdjjtgFd-1kHPlZnYBieJSDhYpjUihMJxqO-WZCi2FBxHaCA-JuEQqiwilRM1P1MtAkc5J1x8l7Rh23fmWBE7Llrj1fPWPwA7A8qk">
+</div>
+<div class="p-md flex flex-col flex-grow">
+<span class="text-primary font-label-md text-label-md mb-xs">Access Your Reports Online</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Report Delivery</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md flex-grow">View and download your diagnostic reports securely from your account.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-xs hover:underline mt-auto w-fit" href="#">
+                        View Reports <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</a>
+</div>
+</div>
+<!-- Service Card 5 -->
+<div class="bg-white rounded-xl shadow-sm border border-outline-variant overflow-hidden hover:shadow-md transition-shadow duration-300 group flex flex-col h-full border-t-4 border-t-primary">
+<div class="h-48 overflow-hidden relative bg-surface-container-low">
+<img alt="Person taking a photo of a physical medical prescription using their smartphone" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYiVQ6iwfDZZYz8oIsFO2b7CGuBlJB5W3qwKlneEwwzpe9oDhWqfHqetEevGoDJOzRynl2O5RNSw1eaJfCgwY6l5J03QXaCYBmsdPvcrUqR0dtCSTThUYwB1UAtblI8Jwq2kuFHt0_ZDmebvVDdPnXgK5qOtki7ldH4_Vgd7q9PMT9nEOCD_01L1gdBV0WTbjDlbD9ZjMQexZ5BI-TgYiBvf6sgLcqFz-v50SZKlQszTa6qMG8Bd9IwS_hdVNt_WH-_Ck">
+</div>
+<div class="p-md flex flex-col flex-grow">
+<span class="text-primary font-label-md text-label-md mb-xs">Upload Your Prescription Easily</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Prescription Upload</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md flex-grow">Upload your prescription and our team can help identify the required diagnostic tests and assist with booking.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-xs hover:underline mt-auto w-fit" href="#">
+                        Upload Prescription <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</a>
+</div>
+</div>
+<!-- Service Card 6 -->
+<div class="bg-white rounded-xl shadow-sm border border-outline-variant overflow-hidden hover:shadow-md transition-shadow duration-300 group flex flex-col h-full border-t-4 border-t-primary">
+<div class="h-48 overflow-hidden relative">
+<img alt="Wide view of a pristine, modern medical laboratory with technicians working at machines" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeYTa7DiLOz9LnqYvBxqQYtdbBTfR5NIcEho4TBo5fYkCvf5sMTRLSMwLlq0oHd0vGjTN7XiVP6uOWyUAyLpowN6hE7Gz1g090k-NU7iS79Ob4m8dOXcnztqx4IBH5vvQ2_CRL8vAksY4SFSl-_caIn0VZJNz4KDGKhCfHIS_gYYoSd_zpUxjFNz1McvPbApdC-mDTNoL-1IR4g3sFTVZl4hyBg5xdOjIAtPO5Az15YcIeqQJbUe0HFks1NkRi5qq2lHA">
+</div>
+<div class="p-md flex flex-col flex-grow">
+<span class="text-primary font-label-md text-label-md mb-xs">Book Your Lab Appointment</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-sm">Lab Visit</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-md flex-grow">Choose a convenient laboratory visit and book your diagnostic test in advance.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-xs hover:underline mt-auto w-fit" href="#">
+                        Book Lab Visit <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose MedsSeva -->
+<section class="py-xl px-gutter max-w-container-max mx-auto border-t border-outline-variant">
+<div class="text-center mb-xl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-sm">Why Choose MedsSeva</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">We combine advanced technology with a patient-first approach.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg">
+<div class="flex flex-col items-center text-center p-md bg-surface rounded-xl shadow-sm border border-outline-variant">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mb-md text-on-primary-container">
+<span class="material-symbols-outlined icon-filled text-3xl">health_and_safety</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Convenient Healthcare</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Accessible services tailored to your schedule.</p>
+</div>
+<div class="flex flex-col items-center text-center p-md bg-surface rounded-xl shadow-sm border border-outline-variant">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mb-md text-on-primary-container">
+<span class="material-symbols-outlined icon-filled text-3xl">home_work</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Home Sample Collection</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Safe and hygienic collection at your doorstep.</p>
+</div>
+<div class="flex flex-col items-center text-center p-md bg-surface rounded-xl shadow-sm border border-outline-variant">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mb-md text-on-primary-container">
+<span class="material-symbols-outlined icon-filled text-3xl">description</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Secure Digital Reports</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Access your medical history anytime, anywhere.</p>
+</div>
+<div class="flex flex-col items-center text-center p-md bg-surface rounded-xl shadow-sm border border-outline-variant">
+<div class="w-16 h-16 bg-primary-container rounded-full flex items-center justify-center mb-md text-on-primary-container">
+<span class="material-symbols-outlined icon-filled text-3xl">touch_app</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Simple Booking Experience</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">User-friendly platform for hassle-free scheduling.</p>
+</div>
+</div>
+</section>
+<!-- How It Works -->
+<section class="py-xl bg-surface-container px-gutter mt-lg">
+<div class="max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-xl text-center">How It Works</h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-lg relative">
+<div class="hidden md:block absolute top-8 left-1/8 right-1/8 h-0.5 bg-outline-variant z-0 w-3/4 mx-auto"></div>
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center font-headline-md text-headline-md mb-md shadow-md border-4 border-surface-container">1</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Choose a Test</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Select from our comprehensive list.</p>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center font-headline-md text-headline-md mb-md shadow-md border-4 border-surface-container">2</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Select Option</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Home collection or lab visit.</p>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center font-headline-md text-headline-md mb-md shadow-md border-4 border-surface-container">3</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Complete Booking</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Confirm details and schedule.</p>
+</div>
+<div class="relative z-10 flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center font-headline-md text-headline-md mb-md shadow-md border-4 border-surface-container">4</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Receive Report</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Get notified when results are ready.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Feature Section 1: Home Collection -->
+
+<!-- Feature Section 2: Digital Reports -->
+
+<!-- Final CTA -->
+<section class="py-xl px-gutter max-w-container-max mx-auto mb-xl">
+<div class="bg-primary-container rounded-3xl p-xl text-center flex flex-col items-center shadow-lg relative overflow-hidden">
+<div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiPgo8cmVjdCB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSIjMDA3YTdhIj48L3JlY3Q+CjxwYXRoIGQ9Ik0wIDBMOCA4Wk04IDBMMCA4WiIgc3Ryb2tlPSIjMDA1ZjVmIiBzdHJva2Utd2lkdGg9IjEiPjwvcGF0aD4KPC9zdmc+')] opacity-20"></div>
+<h2 class="font-headline-lg text-headline-lg text-on-primary-container mb-sm relative z-10">Ready to Take the Next Step?</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container/90 max-w-2xl mb-lg relative z-10">Book your diagnostic test with MedsSeva and choose the healthcare experience that works for you.</p>
+<div class="flex flex-col sm:flex-row gap-md relative z-10">
+<a class="bg-white text-primary-container font-label-md text-label-md px-8 py-3 rounded-lg hover:bg-surface-container transition-all duration-200 shadow-md" href="#">Book a Test</a>
+<a class="border-2 border-white text-white font-label-md text-label-md px-8 py-3 rounded-lg hover:bg-white/10 transition-all duration-200" href="#">Contact Us</a>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-surface-container-lowest w-full py-xl text-primary dark:text-primary-fixed-dim font-body-sm text-body-sm">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-lg px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col gap-sm">
+<div class="flex items-center gap-sm mb-sm"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW7Trjhta9NTog3T4Bm36YGgoaoULkchCqEQNuZci6D9_XUQJuqk5MBfzACs0SsDnSvwgHHmvtTxCEcVyzNYrNGlTQuh4ShwtNq76nLd35bZNjqS6oVxbSp-kVZgI6vI0I2fR1s0UMq70KJLycLXPCceTUYIl_WGTR7iv_59a6UhzPHoneQSiQt6OLX_zqQMVNEIqgW0bAUJMXGezqZASTb6Sa0tWP_74mccGuQNO693uVKMc84qta5kcuqVDqxcl6l24" alt="MedsSeva Logo" class="h-10 w-auto object-contain"></div>
+<p class="text-on-surface-variant dark:text-on-surface mb-md">Smart diagnostics for a healthier tomorrow. Delivering accuracy and care.</p>
+<div class="text-on-surface-variant dark:text-on-surface">
+                    © 2024 MedsSeva Diagnostics. All rights reserved.
+                </div>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-md text-label-md font-bold mb-xs text-primary">Company</h4>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:underline transition-opacity duration-200 py-1" href="#">About Us</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:underline transition-opacity duration-200 py-1" href="#">Careers</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:underline transition-opacity duration-200 py-1" href="#">Contact Us</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-md text-label-md font-bold mb-xs text-primary">Services</h4>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:underline transition-opacity duration-200 py-1" href="#">Our Services</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:underline transition-opacity duration-200 py-1" href="#">Lab Tests</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:underline transition-opacity duration-200 py-1" href="#">Home Collection</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-md text-label-md font-bold mb-xs text-primary">Legal</h4>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:underline transition-opacity duration-200 py-1" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-on-surface hover:text-primary transition-colors hover:underline transition-opacity duration-200 py-1" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+
+
+</body></html>
